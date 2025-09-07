@@ -1,0 +1,14 @@
+﻿node_modules/
+dist/
+coverage/
+.cache/
+**/puppeteer/.local-chromium/
+**/.cache/mongodb-memory-server/
+
+.env
+.env.local
+
+logs/
+*.log
+.DS_Store
+Thumbs.db
